@@ -18,6 +18,8 @@ _Chrome:_
 - Turn on cookies: Next to "Blocked," turn on the switch.
 - Turn off cookies: Turn off Allow sites to save and read cookie data.
 
+/* https://support.google.com/accounts/answer/61416?hl=en&co=GENIE.Platform%3DDesktop */
+
 ### Breek Airbnb:
 
 Ik besluit de stappen die ik hierboven heb beschreven, te doorlopen om zo mijn cookies uit te zetten. Vervolgens ga ik op airbnb.nl aan de gang met het testen van de functionaliteiten. Het geeft me met een popup onderin het scherm, als nog de optie om mijn cookies aan te zetten voor de website (zie afbeelding hieronder). Helaas kan ik er niet voor kiezen om deze popup te sluiten en zal ik dus de hele website met deze popup zitten.
