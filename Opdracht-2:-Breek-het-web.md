@@ -1,0 +1,22 @@
+Voor deze opdracht ga ik bekijken hoe je het web kan breken. Hiervoor bekijk ik voor 2 features wat voor impact het heeft als ik dit uitzet op de website. De 2 features die ik ga bekijken zijn: Cookies niet toestaan en localStorage doet het niet. 
+
+## Cookies niet toestaan
+
+### Wat gebeurt er als je cookies niet toestaat:
+_"What happens if you don’t accept cookies? – The potential problem with refusing to accept cookies is that some website owners may not allow you to use their websites if you don’t accept their cookies. Another downside is that without acceptance, you may not receive the full user experience on certain websites. More on that, below."_ (Johansen, 2021)
+
+Wanneer je ervoor kiest om cookies niet te accepteren, kan het zijn dat je toegang tot een website geweigerd wordt. Dit is allemaal sinds de introductie van GDPR (General Data Protection Regulation). Dat komt omdat sommige websites gewoon simpelweg niet meer werken zonder de toegang tot cookies. Voor de optimale ervaring op een website, wordt het dus aangeraden om cookies te accepteren, behalve als je bang bent voor eventuele schending van de privacy. (Gola, 2019)
+
+### Hoe kan je cookies uitzetten:
+
+
+
+
+
+
+
+## Bronnen
+
+(Gola, 2019) https://www.curvearro.com/blog/2019/12/03/what-happens-if-we-dont-allow-cookies/
+
+(Johansen, 2021) https://us.norton.com/internetsecurity-privacy-should-i-accept-cookies.html#:~:text=What%20happens%20if%20you%20don,user%20experience%20on%20certain%20websites.
