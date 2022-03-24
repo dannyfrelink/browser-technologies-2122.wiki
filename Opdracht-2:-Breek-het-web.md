@@ -51,6 +51,23 @@ Type about:config in the address bar to view advanced settings (you may need to 
 
 Na veel proberen, lukt het mij niet om de website goed te testen zonder localStorage. Ik probeerde mijzelf aan te melden (terwijl ik bovenstaande stappen had gebruikt voor het uitschakelen van localStorage), maar dat ging niet helemaal als gepland. Aangezien ik meerdere keren de melding krijg om cookies toe te staan, en ik dit moest doen om verder te kunnen testen, is denk ik de localStorage weer aangezet. Ik log in op Airbnb en dit deed het allemaal. Echter, wanneer ik de website refresh, zou mijn inlog (lijkt mij) weer teniet worden gedaan en zou ik dus weer uitgelogd moeten zijn. Dit gebeurd helaas niet en het blijkt dus dat mijn inlog tóch ergens opgeslagen is in de browser. Ik beslit dus het verder testen hierbij te stoppen.
 
+## Fixen
+
+Ik moet zeggen dat de problemen die veroorzaakt worden door het uitzetten van cookies & localStorage vooral plaats vinden bij het inloggen. Ik denk dat het inloggen zonder localStorage geen probleem zou moeten zijn, maar dit heb ik niet optimaal kunnen testen. Voor het inloggen zonder cookies waren wel meerdere problemen. Het is wel mogelijk om een login te maken zonder cookies, door bijvoorbeeld een session login met PHP te maken:
+
+_"Otherwise, you can set your session.use_only_cookies to "0" to force the appendage of a session ID to URLs within your php. This approach, however, has several draw backs. Mainly that of keeping the state within the URL, as opposed to the Cookie header. If a user were to copy and paste the URL of the page they were on, and someone else were to click on it, they would both be using the same session."_ (Azabani, 2010)
+
+```php
+<?php
+     ini_set("session.use_cookies", 0);
+     ini_set("session.use_only_cookies", 0);
+     ini_set("session.use_trans_sid", 1);
+     ini_set("session.cache_limiter", "");
+     session_start();
+```
+
+Naast deze oplossing, zou localStorage ook een eventuele oplossing zijn. Daarnaast zou je ook nog server side een inlog systeem kunnen maken om zonder cookies een inlog systeem te genereren. (Greenwood, z.d.) Hierdoor zouden de inlog problemen die nu aanwezig zijn, opgelost kunnen worden.
+
 ## Bronnen
 
 https://www.airbnb.nl/
@@ -65,3 +82,6 @@ MDN. (2022, 18 februari). Window.localStorage - Web APIs | MDN. Geraadpleegd op 
 
 MIDAS. (2021, 26 december). How to enable, disable, or clear your browser’s “Web Storage” cache. Geraadpleegd op 24 maart 2022, van https://mid.as/kb/00103/enable-disable-or-clear-web-storage-cache#:%7E:text=To%20enable%2Fdisable%20Web%20Storage%20in%20Chrome%3A,both%20Web%20Storage%20and%20cookies.
 
+Azabani, D. (2010, 18 september). PHP session without cookies. Stack Overflow. Geraadpleegd op 24 maart 2022, van https://stackoverflow.com/questions/3740845/php-session-without-cookies
+
+Greenwood, S. (z.d.). Is there a way to keep a login session without using any cookies? Quora. Geraadpleegd op 24 maart 2022, van https://www.quora.com/Is-there-a-way-to-keep-a-login-session-without-using-any-cookies
