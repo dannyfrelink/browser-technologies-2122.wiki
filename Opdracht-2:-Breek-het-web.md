@@ -24,7 +24,13 @@ Ik besluit de stappen die ik hierboven heb beschreven, te doorlopen om zo mijn c
 
 
 
-Vervolgens ga ik verder met een aantal functionaliteiten op de website. Ik begin met het inloggen. Ik kan kiezen voor de opties om een derde partij te gebruiken voor het inloggen of door middel van mijn telefoonnummer. Wanneer ik voor een derde partij kies, wordt ik door gelinkt naar deze website. Helaas is het niet mogelijk om hierbij in te loggen, aangezien ik hiervoor cookies moet hebben ingesteld. Ook hierbij is weer een popup die je niet weg kan klikken en het inloggen kan pas beginnen als cookies zijn geaccepteerd. 
+Vervolgens ga ik verder met een aantal functionaliteiten op de website. Ik begin met het inloggen. Ik kan kiezen voor de opties om een derde partij te gebruiken voor het inloggen of door middel van mijn telefoonnummer. Wanneer ik voor een derde partij kies, wordt ik door gelinkt naar deze website. Helaas is het niet mogelijk om hierbij in te loggen, aangezien ik hiervoor cookies moet hebben ingesteld. Ook hierbij is weer een popup die je niet weg kan klikken en het inloggen kan pas beginnen als cookies zijn geaccepteerd. Ik probeer de optie van het invullen van een telefoonnummer en kom hierbij terecht op een loading state, waar nooit een einde aan komt. Hierbij ontvang ik geen feedback dat de aanmelding niet doorgevoerd wordt vanwege cookies.
+
+
+
+Tot slot de basis functionaliteiten van Airbnb, namelijk het zoeken van accommodaties. Deze feature op de website is nog steeds mogelijk zonder cookies. Je kan nog steeds zoeken op plaatsen waar je heen wilt, met hoeveel gasten en op welke data. Dit levert verder allemaal geen problemen op. De problemen beginnen bij het eventueel willen opslaan van een accommodatie. Of zelfs nog een stapje verder, namelijk het willen reserveren van een accommodatie. Wanneer je een accommodatie wilt opslaan, wordt je doorverwezen naar het inlogscherm. Hierbij zijn uiteraard opnieuw de bovengenoemde problemen van toepassing. Voor het reserveren van een accommodatie wordt je gelinkt naar de reservering pagina. Echter wordt deze niet geladen en kan je eindeloos een wit scherm bekijken. Wederom wordt hierbij geen feedback gegeven dat dit probleem komt door de cookies. De enige mogelijkheid om verder te zoeken op de website is door op het 'vorige' pijltje van de browser te klikken.
+
+
 
 
 ## Bronnen
@@ -32,3 +38,5 @@ Vervolgens ga ik verder met een aantal functionaliteiten op de website. Ik begin
 (Gola, 2019) https://www.curvearro.com/blog/2019/12/03/what-happens-if-we-dont-allow-cookies/
 
 (Johansen, 2021) https://us.norton.com/internetsecurity-privacy-should-i-accept-cookies.html#:~:text=What%20happens%20if%20you%20don,user%20experience%20on%20certain%20websites.
+
+https://www.airbnb.nl/
