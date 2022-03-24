@@ -36,6 +36,16 @@ Voor het reserveren van een accommodatie wordt je gelinkt naar de reservering pa
 
 ![Reserveren pagina (geen cookies)](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/opdracht2-cookies-reserveren.png)
 
+## LocalStorage doet het niet
+
+### Wat is localStorage:
+
+
+
+### Hoe zet je localStorage uit:
+
+
+
 ## Bronnen
 
 (Gola, 2019) https://www.curvearro.com/blog/2019/12/03/what-happens-if-we-dont-allow-cookies/
