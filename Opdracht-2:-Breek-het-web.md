@@ -28,9 +28,11 @@ Vervolgens ga ik verder met een aantal functionaliteiten op de website. Ik begin
 
 ![Inlog pagina (geen cookies)](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/opdracht2-cookies-inlog.png)
 
-Tot slot de basis functionaliteiten van Airbnb, namelijk het zoeken van accommodaties. Deze feature op de website is nog steeds mogelijk zonder cookies. Je kan nog steeds zoeken op plaatsen waar je heen wilt, met hoeveel gasten en op welke data. Dit levert verder allemaal geen problemen op. De problemen beginnen bij het eventueel willen opslaan van een accommodatie. Of zelfs nog een stapje verder, namelijk het willen reserveren van een accommodatie. Wanneer je een accommodatie wilt opslaan, wordt je doorverwezen naar het inlogscherm. Hierbij zijn uiteraard opnieuw de bovengenoemde problemen van toepassing. Voor het reserveren van een accommodatie wordt je gelinkt naar de reservering pagina. Echter wordt deze niet geladen en kan je eindeloos een wit scherm bekijken. Wederom wordt hierbij geen feedback gegeven dat dit probleem komt door de cookies. De enige mogelijkheid om verder te zoeken op de website is door op het 'vorige' pijltje van de browser te klikken.
+Tot slot de basis functionaliteiten van Airbnb, namelijk het zoeken van accommodaties. Deze feature op de website is nog steeds mogelijk zonder cookies. Je kan nog steeds zoeken op plaatsen waar je heen wilt, met hoeveel gasten en op welke data. Dit levert verder allemaal geen problemen op. De problemen beginnen bij het eventueel willen opslaan van een accommodatie. Of zelfs nog een stapje verder, namelijk het willen reserveren van een accommodatie. Wanneer je een accommodatie wilt opslaan, wordt je doorverwezen naar het inlogscherm. Hierbij zijn uiteraard opnieuw de bovengenoemde problemen van toepassing.
 
 ![Zoeken pagina (geen cookies)](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/opdracht2-cookies-zoeken.png)
+
+Voor het reserveren van een accommodatie wordt je gelinkt naar de reservering pagina. Echter wordt deze niet geladen en kan je eindeloos een wit scherm bekijken. Wederom wordt hierbij geen feedback gegeven dat dit probleem komt door de cookies. De enige mogelijkheid om verder te zoeken op de website is door op het 'vorige' pijltje van de browser te klikken.
 
 ![Reserveren pagina (geen cookies)](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/opdracht2-cookies-reserveren.png)
 
