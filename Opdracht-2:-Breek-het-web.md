@@ -9,10 +9,22 @@ Wanneer je ervoor kiest om cookies niet te accepteren, kan het zijn dat je toega
 
 ### Hoe kan je cookies uitzetten:
 
+_Chrome:_
+1. On your computer, open Chrome.
+2. At the top right, click More Moreand then Settings.
+3. Under "Privacy and security," click Site settings.
+4. Click Cookies.
+5. From here, you can:
+- Turn on cookies: Next to "Blocked," turn on the switch.
+- Turn off cookies: Turn off Allow sites to save and read cookie data.
+
+### Breek Airbnb:
+
+Ik besluit de stappen die ik hierboven heb beschreven, te doorlopen om zo mijn cookies uit te zetten. Vervolgens ga ik op airbnb.nl aan de gang met het testen van de functionaliteiten. Het geeft me met een popup onderin het scherm, als nog de optie om mijn cookies aan te zetten voor de website (zie afbeelding hieronder). Helaas kan ik er niet voor kiezen om deze popup te sluiten en zal ik dus de hele website met deze popup zitten.
 
 
 
-
+Vervolgens ga ik verder met een aantal functionaliteiten op de website. Ik begin met het inloggen. Ik kan kiezen voor de opties om een derde partij te gebruiken voor het inloggen of door middel van mijn telefoonnummer. Wanneer ik voor een derde partij kies, wordt ik door gelinkt naar deze website. Helaas is het niet mogelijk om hierbij in te loggen, aangezien ik hiervoor cookies moet hebben ingesteld. Ook hierbij is weer een popup die je niet weg kan klikken en het inloggen kan pas beginnen als cookies zijn geaccepteerd. 
 
 
 ## Bronnen
