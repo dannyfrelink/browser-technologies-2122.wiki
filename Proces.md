@@ -6,5 +6,6 @@ Na lang bezig te zijn geweest met het beter leren kennen van het begrip progress
 
 Aangezien dit vak draait om de core functionaliteiten van de app, besloot ik om hier ook mee te beginnen. Ik kies er bewust voor om nog geen CSS of JS te gebruiken om ervoor te zorgen dat de website alle functionaliteiten heeft met alleen HTML. Hieronder is het resultaat hiervan terug te vinden.
 
-![Begin scherm](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/home-screen.png)
-![Vak 1 scherm](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/subject1.png)
+| Begin scherm | Vak 1 scherm |
+| :----------: | :----------: |
+| ![Begin scherm](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/home-screen.png) | ![Vak 1 scherm](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/subject1.png) |
