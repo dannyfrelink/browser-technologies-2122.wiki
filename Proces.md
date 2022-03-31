@@ -8,4 +8,17 @@ Aangezien dit vak draait om de core functionaliteiten van de app, besloot ik om 
 
 | Begin scherm | Vak 1 scherm |
 | :----------: | :----------: |
-| ![Begin scherm](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/home-screen.png) | ![Vak 1 scherm](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/subject1.png) |
+| ![Begin scherm](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/home-screen.png) | ![Vak 1 pagina](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/subject1.png) |
+
+Dag twee ben ik mij meer gaan focussen op de extra functionaliteiten van mijn website. Hiervoor vond ik het opslaan van de ingevulde waardes het belangrijkst. Ik bedacht de optie om data op te slaan in een variabele, welke ik vervolgens over verschillende routing kon gebruiken. Dit kreeg ik uiteindelijk aan de praat en lukte het mij dus om de data te bewaren als de gebruiker een pagina terug gaat. Ook wanneer de gebruiker de pagina afsluit en later weer opent, blijven de ingevulde resultaten aanwezig.
+
+![Ingevulde data opslaan](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/save-data.png)
+
+Vervolgens ben ik verder gegaan met het stylen van mijn website. Ik begon met kleuren uit te zoeken die ik wilde gebruiken en kwam al gauw bij een combinatie die mij aansprak. Daarna was het een kwestie van de afstanden tussen elementen bepalen. Alles viel hierbij al gauw op zijn plek. Om het responsive te maken, heb ik gebruik gemaakt van `clamp` (wat niet overal ondersteund wordt). Hier wil ik volgende week even vragen wat de docenten hiervan vinden.
+
+![Begin pagina styling](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/home-screen-styling.png)
+![Vak 1 pagina styling](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/subject1-styling.png)
+
+Wanneer de gebruiker alle vragen in de enquête heeft ingevuld, komt diegene terecht op de succes pagina. Deze pagina heb ik vrij simpel gehouden met een klein bedank bericht. Het leek mij leuk om de gebruiker ook de optie te geven om de antwoorden aan te passen. Om dit gebruiksvriendelijk te maken, wilde ik ervoor zorgen dat de gebruiker meteen naar de gewenste pagina kan gaan. Hier kwam het eerste beetje Javascript aan te pas. Met de geselecteerde waarde van het dropdown menu wordt de `href` van de anchor tag aangepast. Om de core functionaliteiten te bewaren, heeft de anchor tag een `href='/'` wat de gebruiker bij de afwezigheid van Javascript terug linkt naar de home pagina.
+
+![Succes pagina](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/success-page-styling.png)
