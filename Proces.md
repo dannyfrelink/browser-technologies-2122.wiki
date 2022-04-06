@@ -22,3 +22,7 @@ Vervolgens ben ik verder gegaan met het stylen van mijn website. Ik begon met kl
 Wanneer de gebruiker alle vragen in de enquête heeft ingevuld, komt diegene terecht op de succes pagina. Deze pagina heb ik vrij simpel gehouden met een klein bedank bericht. Het leek mij leuk om de gebruiker ook de optie te geven om de antwoorden aan te passen. Om dit gebruiksvriendelijk te maken, wilde ik ervoor zorgen dat de gebruiker meteen naar de gewenste pagina kan gaan. Hier kwam het eerste beetje Javascript aan te pas. Met de geselecteerde waarde van het dropdown menu wordt de `href` van de anchor tag aangepast. Om de core functionaliteiten te bewaren, heeft de anchor tag een `href='/'` wat de gebruiker bij de afwezigheid van Javascript terug linkt naar de home pagina.
 
 ![Succes pagina](https://github.com/dannyfrelink/browser-technologies-2122/blob/main/images/success-page-styling.png)
+
+## Week 2:
+
+Deze week staat voor mij in het thema van testen en ervoor zorgen dat mijn website op zoveel mogelijk plekken en manier werkt. In mijn persoonlijke browser (Chrome) hoef ik niet veel te testen zonder JS en CSS, aangezien ik juist stap voor stap mijn website heb gebouwd. Ik besluit het kort te testen en merk dat alles vlekkeloos verloopt. Vervolgens ga ik kijken wat er gebeurd als ik Cookies blokkeer. Door Cookies te blokkeren in Chrome, zet je automatisch ook je localStorage uit, dus dit kan ik hier dan tegelijk mee testen. Ook hierbij ervaar ik helemaal geen problemen en werkt mijn website naar behoren.
