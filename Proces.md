@@ -43,3 +43,4 @@ Bij het inladen van mijn website (met IPv4) merk ik al direct dat er iets anders
 
 ### Website verbeteren
 
+Voor het verbeteren van mijn website ben ik gaan zoeken op [caniuse.com](https://caniuse.com/) naar dingen die niet ondersteund worden op alle browsers. Ik kwam een aantal CSS properties tegen die niet volledig ondersteund werden. Hiervoor besloot ik om gebruik te gaan maken van `@supports`. Aangezien ik mijn CSS al volledig had geschreven, was het op sommige plekken makkelijker om `@supports not` te gebruiken. Ik heb een supports toegevoegd voor `(display: flex)`, `(width: fit-content)`, `(transform: scale(1.15)) and (transition: transform 0.5s)` en `(clamp())`.
