@@ -25,4 +25,21 @@ Wanneer de gebruiker alle vragen in de enquête heeft ingevuld, komt diegene ter
 
 ## Week 2:
 
+### Testen Chrome:
+
 Deze week staat voor mij in het thema van testen en ervoor zorgen dat mijn website op zoveel mogelijk plekken en manier werkt. In mijn persoonlijke browser (Chrome) hoef ik niet veel te testen zonder JS en CSS, aangezien ik juist stap voor stap mijn website heb gebouwd. Ik besluit het kort te testen en merk dat alles vlekkeloos verloopt. Vervolgens ga ik kijken wat er gebeurd als ik Cookies blokkeer. Door Cookies te blokkeren in Chrome, zet je automatisch ook je localStorage uit, dus dit kan ik hier dan tegelijk mee testen. Ook hierbij ervaar ik helemaal geen problemen en werkt mijn website naar behoren.
+
+Verder ben ik gaan kijken wat er gebeurd bij het uitzetten van Custom Fonts. Hier verandert echter helemaal niks, aangezien ik ook geen gebruik heb gemaakt van Custom Fonts. Ook test ik in Chrome nog even hoe de website functioneert als ik het internet op een langzaam 3G netwerk zet. Zoals te verwachten is, gaat dit een stuk langzamer dan ik gewend was. Ik merk dat ik weinig feedback geef wanneer de gebruiker naar de volgende pagina wilt. Dit is iets wat ik wellicht nog zou kunnen toevoegen.
+
+### Testen Firefox:
+
+Vervolgens ga ik verder met het testen in een niet Chromium browser. Hiervoor kies ik ervoor om gebruik te maken van Firefox. Om mijn website zo zorgvuldig mogelijk te testen en te kunnen vergelijken met Chrome, besluit ik om precies dezelfde stappen te doorlopen. Ik begin dus wederom met het testen van het weghalen van JS en CSS. Hierbij bevind ik hetzelfde als op de Chrome browser, namelijk dat mijn website nog steeds fatsoenlijk functioneert. Ook bij het uitzetten van Cookies en localStorage merk ik geen veranderingen in de werking van mijn website.
+
+Zoals ik eerder al had aangegeven, maak ik geen gebruik van Custom Fonts. Ik besluit het toch even te testen en zoals verwacht, blijft mijn website hetzelfde. Wat betreft het vertragen van de netwerksnelheid, test ik de website op een GPRS verbinding. Ik merk dat de snelheid van de website wel iets beter is als die op Chrome. Ik heb hier minder last van dat ik geen feedback krijg.
+
+### Testen iPhone 8 (Safari):
+
+Bij het inladen van mijn website (met IPv4) merk ik al direct dat er iets anders is in mijn styling. Ik heb op mijn laptop ervoor gezorgd dat iets centraal wordt uitgelijnd, maar dit wordt niet gedaan op mijn mobiel. Voor het testen begin ik wederom bij het uitzetten van JS en CSS. Ik ondervind hetzelfde als bij de vorige browsers, namelijk dat alles nog steeds werkt zoals het hoort te doen. Ook bij het blokkeren van Cookies merk ik geen veranderingen van bij de vorige tests. Het uitvoeren van de overige tests kreeg ik helaas niet voor elkaar. Ik kon geen mogelijkheid vinden om dit te doen.
+
+### Website verbeteren
+
