@@ -43,4 +43,54 @@ Bij het inladen van mijn website (met IPv4) merk ik al direct dat er iets anders
 
 ### Website verbeteren
 
-Voor het verbeteren van mijn website ben ik gaan zoeken op [caniuse.com](https://caniuse.com/) naar dingen die niet ondersteund worden op alle browsers. Ik kwam een aantal CSS properties tegen die niet volledig ondersteund werden. Hiervoor besloot ik om gebruik te gaan maken van `@supports`. Aangezien ik mijn CSS al volledig had geschreven, was het op sommige plekken makkelijker om `@supports not` te gebruiken. Ik heb een supports toegevoegd voor `(display: flex)`, `(width: fit-content)`, `(transform: scale(1.15)) and (transition: transform 0.5s)` en `(clamp())`.
+Voor het verbeteren van mijn website ben ik gaan zoeken op [caniuse.com](https://caniuse.com/) naar dingen die niet ondersteund worden op alle browsers. Ik kwam een aantal CSS properties tegen die niet volledig ondersteund werden. Hiervoor besloot ik om gebruik te gaan maken van `@supports`. Aangezien ik mijn CSS al volledig had geschreven, was het op sommige plekken makkelijker om `@supports not` te gebruiken. Ik heb een supports toegevoegd voor `(display: flex)`, `(transform: scale(1.15)) and (transition: transform 0.5s)` en `(clamp())`.
+
+Verder kwam ik erachter dat ook een aantal dingen in HTML niet helemaal ondersteund wordt. Zo wordt de `input[type="data"]` niet overal ondersteund. Ik ging op zoek naar een oplossing voor in de browsers die dit niet ondersteunen en kwam erachter dat dit probleem zichzelf oplost. Het input veld wordt namelijk automatisch omgezet in een `input[type="text"]` als de andere niet ondersteund wordt. Ook kwam ik erachter dat `required` niet in alle browsers ondersteund wordt. Hiervoor heb ik in Javascript een functie geschreven die een `alert` message geeft als er een veld niet is ingevuld.
+
+```js
+const inputs = document.querySelectorAll('input');
+const textareas = document.querySelectorAll('textarea');
+const form = document.querySelector('form');
+
+const checkFieldLength = () => {
+	inputs.forEach(input => {
+		if (input.value.length == 0) {
+			form.addEventListener('submit', () => {
+				alert('Nog niet alle velden zijn ingevuld')
+			})
+		}
+	});
+        textareas.forEach(textarea => {
+		if (textarea.value.length == 0) {
+			form.addEventListener('submit', () => {
+				alert('Nog niet alle velden zijn ingevuld')
+			})
+		}
+	});
+}
+checkFieldLength()
+```
+
+Ook ben ik nog wat verder gegaan met het optimaliseren van mijn website. Zo heb ik een select, die alleen een werking heeft als Javascript aan staat, een class met `display: none` gegeven. Vervolgens heb ik Javascript deze class met `classList` van het element verwijderd, zodat ie mét Javascript wél zichtbaar is. Daarnaast ben ik ook bezig geweest met het toevoegen van een loader aan mijn buttons. Zoals eerder te lezen was, was ik er bij het testen achter gekomen dat mijn website geen feedback geeft bij het laden. Vooral bij trager internet kan dit voor verwarring zorgen. Vandaar dat ik een loader heb toegevoegd aan mijn buttons die getoond wordt als erop geklikt is. Zonder Javascript zal deze feedback dus niet te zien zijn.
+
+```js
+const button = document.querySelector('button');
+const loader = document.querySelector('#loader');
+const anchor = document.querySelector('a');
+const loaderBack = document.querySelector('#loader_back');
+
+const showLoaders = () => {
+    if(button && loader) {
+        button.addEventListener('click', () => {
+            loader.classList.remove('hidden');
+        });
+    }
+
+    if(anchor && loaderBack) {
+        anchor.addEventListener('click', () => {
+            loaderBack.classList.remove('hidden');
+        });
+    }
+}
+showLoaders();
+```
