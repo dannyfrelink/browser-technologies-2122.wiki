@@ -99,17 +99,24 @@ const showLoaders = () => {
 showLoaders();
 ```
 
-Ik ben verder gegaan met het toevoegen van feature detection. Voor CSS is dit het gebruiken van `@supports`, wat ik eerder al heb gedaan. Voor JS is dit het checken of iets wordt ondersteund met een `if()` statement. Ik besluit eerst te checken op caniuse.com welke dingen allemaal niet op alle browsers ondersteund wordt. Ik kom erachter dat `classList` en `forEach` niet op alle browsers te gebruiken is. Hieronder is te zien hoe ik feature detection hierop heb toegepast.
+Ik ben verder gegaan met het toevoegen van feature detection. Voor CSS is dit het gebruiken van `@supports`, wat ik eerder al heb gedaan. Voor JS is dit het checken of iets wordt ondersteund met een `if()` statement. Ik besluit eerst te checken op caniuse.com welke dingen allemaal niet op alle browsers ondersteund wordt. Ik kom erachter dat `classList` en `forEach` niet op alle browsers te gebruiken is. Hieronder is te zien hoe ik feature detection hierop heb toegepast. Ik heb ervoor gekozen om forEach voor het gemak om te zetten naar een `for` loop.
 
 ```js
-if (classList) {
+for (var i = 0; i < inputs.length; i++) {
+    if (inputs[i].value.length == 0) {
+        event.preventDefault()
+        alert('Nog niet alle velden zijn ingevuld');
+    }
+}
+
+if (document.body.classList) {
     loaderBack.classList.remove('hidden');
 }
 else {
     loaderBack.style.display = 'block';
 }
 
-if(classList) {
+if(document.body.classList) {
     changeAnswersLabel.classList.remove('hidden');
     changeAnswersSelect.classList.remove('hidden');
 }
