@@ -41,7 +41,11 @@ Zoals ik eerder al had aangegeven, maak ik geen gebruik van Custom Fonts. Ik bes
 
 Bij het inladen van mijn website (met IPv4) merk ik al direct dat er iets anders is in mijn styling. Ik heb op mijn laptop ervoor gezorgd dat iets centraal wordt uitgelijnd, maar dit wordt niet gedaan op mijn mobiel. Voor het testen begin ik wederom bij het uitzetten van JS en CSS. Ik ondervind hetzelfde als bij de vorige browsers, namelijk dat alles nog steeds werkt zoals het hoort te doen. Ook bij het blokkeren van Cookies merk ik geen veranderingen van bij de vorige tests. Het uitvoeren van de overige tests kreeg ik helaas niet voor elkaar. Ik kon geen mogelijkheid vinden om dit te doen.
 
-### Website verbeteren
+### Testen Ipod:
+
+Voor de eindbeoordeling heb ik één van de IOS devices toegewezen gekregen. Ik besluit dus mijn website te testen op een iPod. Ik kom erachter dat `display: flex` niet ondersteund wordt. Wanneer dit niet ondersteund wordt, moet ik er dus voor zorgen dat `br` zichtbaar is. Hierdoor blijft mijn code wel gewoon fatsoenlijk leesbaar. Ook kwam ik erachter dat de navigatie soms een beetje misging, aangezien de buttons dicht bij de 'delen' link van de iPod zit. Hierdoor komt het vaak voor dat je per ongeluk op die link drukt in plaats van de navigatie buttons. Hier moet dus ook nog een `br` aan worden toegevoegd. Ook crasht de server ook vaak als er op die link is geklikt. Hiervoor moet ik in mijn `index.js` nog even iets aanpassen in de routing.
+
+### Website verbeteren:
 
 Voor het verbeteren van mijn website ben ik gaan zoeken op [caniuse.com](https://caniuse.com/) naar dingen die niet ondersteund worden op alle browsers. Ik kwam een aantal CSS properties tegen die niet volledig ondersteund werden. Hiervoor besloot ik om gebruik te gaan maken van `@supports`. Aangezien ik mijn CSS al volledig had geschreven, was het op sommige plekken makkelijker om `@supports not` te gebruiken. Ik heb een supports toegevoegd voor `(display: flex)`, `(transform: scale(1.15)) and (transition: transform 0.5s)` en `(clamp())`.
 
@@ -93,4 +97,24 @@ const showLoaders = () => {
     }
 }
 showLoaders();
+```
+
+Ik ben verder gegaan met het toevoegen van feature detection. Voor CSS is dit het gebruiken van `@supports`, wat ik eerder al heb gedaan. Voor JS is dit het checken of iets wordt ondersteund met een `if()` statement. Ik besluit eerst te checken op caniuse.com welke dingen allemaal niet op alle browsers ondersteund wordt. Ik kom erachter dat `classList` en `forEach` niet op alle browsers te gebruiken is. Hieronder is te zien hoe ik feature detection hierop heb toegepast.
+
+```js
+if (classList) {
+    loaderBack.classList.remove('hidden');
+}
+else {
+    loaderBack.style.display = 'block';
+}
+
+if(classList) {
+    changeAnswersLabel.classList.remove('hidden');
+    changeAnswersSelect.classList.remove('hidden');
+}
+else {
+    changeAnswersLabel.style.display = 'block';
+    changeAnswersSelect.style.display = 'block';
+}
 ```
